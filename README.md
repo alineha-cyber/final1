@@ -14,4 +14,4 @@ Special notes:
 		The "fpc" plugg-in is not used in the project, but may be useful for creating a "non-vr" mode for your web-aplication. 
 		
 		
-		This template is cobbled together by Gregory Vershbow for the Immersive Inquiry Studio and VR 4 artists. 
+		This template is cobbled together by Gregory Vershbow for the Immersive Inquiry Studio and VR 4 artists. :)
